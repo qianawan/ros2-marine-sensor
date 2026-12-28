@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>marine_sensor_comm</name>
+  <version>0.1.0</version>
+  <description>Marine sensor telemetry over ROS 2 with QoS reliability testing</description>
+  <maintainer email="qiaoyu@example.com">Qiaoyu Wan</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <exec_depend>ros2launch</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
